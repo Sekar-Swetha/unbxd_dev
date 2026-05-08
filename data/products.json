@@ -88,7 +88,7 @@
     "trust_score": 91,
     "image_url": null,
     "expiry_date": "2027-11",
-    "is_available": true,
+    "is_available": false,
     "is_auction": false,
     "auction_end_time": null,
     "current_bid": null,
